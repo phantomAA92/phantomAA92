@@ -32,10 +32,9 @@
 ## 📊 Project & Repo Stats
 
 <p>
-  <!-- Generated charts: languages donut & top repos pie -->
-  <img src="./assets/github-charts/languages-donut.png" alt="Languages Donut" />
-  <img src="./assets/github-charts/top-repos-pie.png" alt="Top Repos Pie" />
+  <img src="./assets/github-charts/languages-donut.svg" alt="Language distribution across public repositories" width="100%" />
   <br/>
+  <img src="./assets/github-charts/top-repos-bar.svg" alt="Largest public repositories by code volume" width="100%" />
   <!-- fallback: keep existing GitHub Readme Stats cards for quick glance -->
   <!-- GitHub Readme Stats temporarily disabled due to service outage
   <img src="https://github-readme-stats.vercel.app/api?username=phantomAA92&show_icons=true" alt="PhantomAA92's GitHub Stats"/>
